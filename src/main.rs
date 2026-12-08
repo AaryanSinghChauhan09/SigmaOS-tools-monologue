@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-tools-monologue — webcam profile selection & trim CLI.
 //!
 //! Commands:

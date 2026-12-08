@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS Tools Monologue - Webcam & Audio recording engine with timeline trimming.
 
 /// Video capture profile.
