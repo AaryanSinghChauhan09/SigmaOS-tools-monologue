@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-monologue-maintenance
-description: Maintain SigmaOS-tools-monologue (system): tools monologue component
+description: "Maintain SigmaOS-tools-monologue (system): tools monologue component"
 ---
 
 # SigmaOS-tools-monologue Maintenance & Parity Skill
