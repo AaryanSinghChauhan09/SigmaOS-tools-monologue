@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** tools monologue component
+- **Description:** SigmaOS Tools Monologue - Webcam & Audio recording engine with timeline trimming
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-monologue` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
