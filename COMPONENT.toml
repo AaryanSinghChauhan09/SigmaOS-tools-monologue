@@ -7,7 +7,7 @@ description = "SigmaOS Tools Monologue - Webcam & Audio recording engine with ti
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tools-monologue"]
 depends_on = []
 
 [maturity]
