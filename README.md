@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## CLI
+
+```
+usage: monologue profile <cam> <mic> <WxH@fps>... | trim <start> <end>
+```
+
 ## Next milestone
 
 Hardware and runtime integration
