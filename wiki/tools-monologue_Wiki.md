@@ -4,7 +4,7 @@ tools monologue component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-monologue`
 - **Maturity:** Implemented
 - **Language:** rust
 
