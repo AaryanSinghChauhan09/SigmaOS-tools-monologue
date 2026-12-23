@@ -4,7 +4,7 @@ tools monologue component
 
 ## Overview
 
-`SigmaOS-tools-monologue` — SigmaOS Tools Monologue - Webcam & Audio recording engine with timeline trimming. It follows the fleet-wide
+`SigmaOS-tools-monologue` — Webcam & Audio recording engine with timeline trimming. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

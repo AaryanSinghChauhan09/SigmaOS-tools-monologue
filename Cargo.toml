@@ -3,7 +3,7 @@ name = "sigmaos-tools-monologue"
 version = "0.1.0"
 edition = "2021"
 authors = ["Aaryan Singh Chauhan <aaryansinghchauhan@sigmaos.internal>"]
-description = "SigmaOS Tools Monologue - Webcam & Audio recording engine with timeline trimming"
+description = "Webcam & Audio recording engine with timeline trimming"
 license = "GPL-3.0-or-later"
 
 [dependencies]

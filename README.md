@@ -1,6 +1,6 @@
 # SigmaOS-tools-monologue
 
-- **Description:** SigmaOS Tools Monologue - Webcam & Audio recording engine with timeline trimming
+- **Description:** Webcam & Audio recording engine with timeline trimming
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~212 non-empty LOC
 - **Tests:** `tests/` present
