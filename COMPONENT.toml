@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "SigmaOS Tools Monologue - Webcam & Audio recording engine with timeline trimming"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
