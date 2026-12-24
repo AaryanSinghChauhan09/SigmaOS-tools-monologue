@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-tools-monologue
-- **Description:** SigmaOS Tools Monologue - Webcam & Audio recording engine with timeline trimming
+- **Description:** Webcam & Audio recording engine with timeline trimming
 - **Implementation:** Rust — 3 source file(s), ~222 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
-- **Working tree:** clean
+- **Last commit:** docs: normalize tools component description (2026-12-23)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
