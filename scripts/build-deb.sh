@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Webcam & Audio recording engine with timeline trimming
- Webcam & Audio recording engine with timeline trimming
+ SigmaOS component: Webcam & Audio recording engine with timeline trimming
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
