@@ -1,6 +1,7 @@
 ## SigmaOS-tools-monologue
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-tools-monologue — Development Plan
 - [tools-monologue_Wiki](tools-monologue_Wiki.md) — SigmaOS-tools-monologue Component Wiki
 
 ## Fleet
