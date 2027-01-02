@@ -1,0 +1,1 @@
+**SigmaOS-tools-monologue** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-monologue) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-tools-monologue/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
